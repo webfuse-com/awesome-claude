@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) -  Remote Streamable HTTP MCP server and CLI connecting Claude to 600,000+ live verified company career-portal jobs and employer-stated salary benchmarks (`https://tivrin.com/mcp/public`).
 
 ---
 
