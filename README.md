@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - Remote Streamable-HTTP MCP server (`https://x402.fored.id/mcp`) exposing 115+ MCP tools and 61+ x402 Base USDC API routes for DNS/TLS, supply-chain, Web3, and security audits (free limited previews + pay-per-call full audits).
 
 ---
 
