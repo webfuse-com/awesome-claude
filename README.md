@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) -  MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 spend-only) and Claude Code plugin (`/plugin marketplace add IMBAwallet/agent-mcp`) for prepaid virtual Visa/Mastercard cards, 150+ country eSIMs, and 20,000+ gift cards with zero withdrawal endpoints.
 
 ---
 
