@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [Mint Modeler MCP](https://mcp.mint.gg/docs) - Hosted Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) and MIT Three.js skills for searching 8,573+ free CC0 1.0 GLB 3D models and generating PBR 3D assets in Claude.
 
 ---
 
