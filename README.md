@@ -185,6 +185,8 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 
 - [Claude Desktop](https://claude.ai/download) -  Official Claude desktop app for macOS and Windows. Includes a dedicated **Code** tab (GUI for Claude Code) and **Cowork** for non-technical users.
 - [Claude Desktop Debian](https://github.com/aaddrick/claude-desktop-debian#readme) -  Unofficial Claude desktop app for Debian/Linux.
+- [CChello](https://cchello.com/?utm_source=github&utm_medium=awesome&utm_campaign=webfuse_awesome_claude) -  Managed pay-as-you-go access for running the official, unmodified Claude Desktop app (Cowork, Code, Artifacts, MCP) on Windows and macOS with free trial credits.
+- [Claude Desktop CN Toolkit](https://github.com/m8500321/claude-desktop-cn-toolkit) -  Open-source Windows/macOS read-only diagnostic scripts, official signature verifier, and troubleshooting guide for Claude Desktop.
 
 ---
 
