@@ -142,6 +142,7 @@ Terminal-first agentic coding tool (CLI), with VS Code/JetBrains IDE integration
 Open standard (Linux Foundation) for connecting Claude to tools, repos, databases, tickets, and more. Supports one-click desktop extensions (`.mcpb` files).
 
 - [MCP official site](https://modelcontextprotocol.io/) -  Spec, SDKs, and quickstart.
+- [PhotoCraft](https://github.com/storytold/photocraft#readme) -  Open-source Photoshop-compatible image editor with a command-driven MCP server for agent workflows.
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
