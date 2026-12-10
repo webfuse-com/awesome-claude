@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [Decision Model Leaderboard](https://github.com/huytieu/decision-model-leaderboard) -  MCP server (`npx -y decision-model-leaderboard mcp`) and Claude Code plugin that tells your coding agent which decision model to use for classify, route, gate, rank and judge tasks, with live benchmarks.
 
 ---
 
