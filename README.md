@@ -64,6 +64,7 @@ Model IDs from the 4.6 generation onward are dateless but still pinned snapshots
 
 ### 🔌 API & Developer Platform
 
+- [Muart API](https://muart.ai/) - Stateless remote MCP server (`https://muart.ai/mcp`) and unified multimodal AI media API gateway for image, video, and audio generation.
 - [Claude Developer Console](https://console.anthropic.com) -  API keys, prompt testing, usage monitoring, Claude Code sessions.
 - [Official Documentation](https://platform.claude.com/docs/) -  Full reference for Messages API, tool use, computer use, prompt caching, structured outputs, citations, MCP Connector, and Claude Code.
 - [Models & Pricing](https://platform.claude.com/docs/en/about-claude/models/overview) -  Latest model IDs, pricing, context windows, thinking features, and cloud provider IDs.
