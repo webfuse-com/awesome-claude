@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [StarVeil AI](https://github.com/gdfsdjj145/starveil-comic-skill) -  Remote Streamable HTTP MCP server (`https://starveilai.com/api/mcp`) and 6 MIT Agent Skills for persistent-character comic & webtoon generation, bounding-box QA repair, and 6-language translation.
 
 ---
 
