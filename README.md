@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) -  Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) and 3 Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) for sending real physical USPS mail (photo postcards, First-Class letters, Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM) and custom-domain email via Stripe or HTTP x402 Base USDC.
 
 ---
 
