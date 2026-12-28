@@ -185,6 +185,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 
 - [Claude Desktop](https://claude.ai/download) -  Official Claude desktop app for macOS and Windows. Includes a dedicated **Code** tab (GUI for Claude Code) and **Cowork** for non-technical users.
 - [Claude Desktop Debian](https://github.com/aaddrick/claude-desktop-debian#readme) -  Unofficial Claude desktop app for Debian/Linux.
+- [Alook](https://alook.ai/claude-group-chat) -  Open-source (Apache-2.0) multiplayer team chat desktop app where teammates collaborate with local Claude Code and other CLI agents in shared channels with zero model markup ([GitHub](https://github.com/alookai/alook)).
 
 ---
 
