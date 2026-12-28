@@ -126,7 +126,7 @@ Model IDs from the 4.6 generation onward are dateless but still pinned snapshots
 ## 🛠️ Claude Code & Model Context Protocol (MCP)
 
 **Anthropic's agentic coding platform and open extension standard**
-- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP connector for searching 7.2M US and EP mechanical patents and running pay-per-run claim charts.
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP connector for searching 6.2M US and EP mechanical patents and running pay-per-run claim charts.
 
 ### 🤖 Claude Code
 
