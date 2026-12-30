@@ -145,7 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
-
+- [EverOS-MCP](https://github.com/EverMind-AI/EverOS-MCP) - Official MCP server that gives Claude Code, Codex and Cursor long-term memory through EverOS.
 ---
 
 ## ⭐ Community Curated Lists
