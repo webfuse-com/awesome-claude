@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [oursmemeg-dev/ours-mcp](https://github.com/oursmemeg-dev/ours-mcp) -  Non-custodial perpetual DEX MCP server (48 remote tools at `https://api.ours.meme/api/mcp`) on BNB Smart Chain (DefiLlama-indexed) with 50x Pyth markets (BTC, ETH, BNB, SOL, 24/7 XAU Gold).
 
 ---
 
