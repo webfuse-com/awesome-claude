@@ -40,11 +40,11 @@ AI assistant by Anthropic for complex reasoning, code generation, and analysis t
 - **Claude Sonnet 5.5** (Sep 28, 2026) -  The best combination of speed and intelligence. A clear upgrade over Sonnet 5: 30%+ faster output, up to 30% cheaper per task because it uses fewer tokens, and 70.6% on Terminal-Bench 4.0. Adaptive thinking with default effort `high`. [Announcement](https://www.anthropic.com/claude-sonnet-5-5) | [Docs](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) | [System Card](https://www.anthropic.com/claude-sonnet-5-5-system-card)
 - **Claude Haiku 5.5** (Oct 7, 2026) -  The cheapest, fastest small Claude yet: 1M context, ~75% cheaper to run than Haiku 4.5 on average, and a big capability jump (OSWorld 2.1 72.4% vs 15.7%, Humanity's Last Exam 45.9% vs 10.2%). Made for high-volume, real-time and sub-agent work. [Announcement](https://www.anthropic.com/news/claude-haiku-5-5) | [System Card](https://www.anthropic.com/claude-haiku-5-5-system-card)
 
-**Key specs (API):**  
-- Fable 5.2: `claude-fable-5-2` • $8/$40 per MTok • 1M context / 128K max output  
-- Opus 5.5: `claude-opus-5-5` • $4/$20 per MTok • 1M context / 128K max output  
-- Sonnet 5.5: `claude-sonnet-5-5` • $2/$10 per MTok • 1M context / 128K max output  
-- Haiku 5.5: `claude-haiku-5-5` • from $0.10/$0.50 per MTok (higher above 100K-token prompts) • 1M context / 128K max output  
+**Key specs (API):**
+- Fable 5.2: `claude-fable-5-2` • $8/$40 per MTok • 1M context / 128K max output
+- Opus 5.5: `claude-opus-5-5` • $4/$20 per MTok • 1M context / 128K max output
+- Sonnet 5.5: `claude-sonnet-5-5` • $2/$10 per MTok • 1M context / 128K max output
+- Haiku 5.5: `claude-haiku-5-5` • from $0.10/$0.50 per MTok (higher above 100K-token prompts) • 1M context / 128K max output
 
 Model IDs from the 4.6 generation onward are dateless but still pinned snapshots, not evergreen pointers. See [Model IDs and versioning](https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions). Full comparison: [Models overview](https://platform.claude.com/docs/en/models/overview) | [Pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 
@@ -89,6 +89,7 @@ Model IDs from the 4.6 generation onward are dateless but still pinned snapshots
 
 - [Claude Cookbook](https://github.com/anthropics/claude-cookbooks) -  Official notebooks and recipes for common patterns (RAG, tool use, Skills, MCP).
 - [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts) -  Ready-to-deploy example apps.
+- [ai-api-probe](https://github.com/Prinput/ai-api-probe) - Zero-dependency Python CLI to benchmark Anthropic Messages (/v1/messages) TTFT, streaming TPS, tool_use compatibility, and unexpected prompt-token inflation locally (MIT).
 
 ### ☁️ Cloud Providers
 
