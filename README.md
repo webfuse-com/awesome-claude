@@ -66,6 +66,7 @@ Model IDs from the 4.6 generation onward are dateless but still pinned snapshots
 
 - [Claude Developer Console](https://console.anthropic.com) -  API keys, prompt testing, usage monitoring, Claude Code sessions.
 - [Official Documentation](https://platform.claude.com/docs/) -  Full reference for Messages API, tool use, computer use, prompt caching, structured outputs, citations, MCP Connector, and Claude Code.
+- - [Jarbird](https://jarbird.com) -  OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price).
 - [Models & Pricing](https://platform.claude.com/docs/en/about-claude/models/overview) -  Latest model IDs, pricing, context windows, thinking features, and cloud provider IDs.
 
 ### 🔧 SDKs & Development Tools
