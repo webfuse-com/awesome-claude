@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) - Open-source (MIT) local-first MCP server sharing `AGENTS.md`, `SKILL.md` skills, files, and notes across Claude Code, Cursor, VS Code, and Codex.
 
 ---
 
